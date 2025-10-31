@@ -1,0 +1,234 @@
+/* ProQualis - Estilos principais */
+QWidget {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+QMainWindow {
+    background-color: #ffffff;
+}
+
+/* Botões */
+QPushButton {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-weight: 500;
+    min-width: 80px;
+}
+
+QPushButton:hover {
+    background-color: #0b5ed7;
+}
+
+QPushButton:pressed {
+    background-color: #0a58ca;
+}
+
+QPushButton:disabled {
+    background-color: #6c757d;
+    color: #ffffff;
+}
+
+/* Botão de perigo/cancelar */
+QPushButton[class="danger"] {
+    background-color: #dc3545;
+}
+
+QPushButton[class="danger"]:hover {
+    background-color: #bb2d3b;
+}
+
+/* Campos de entrada - tamanhos controlados */
+QLineEdit {
+    border: 2px solid #dee2e6;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 13px;
+    background-color: #ffffff;
+    min-height: 35px;
+    max-height: 35px;
+}
+
+QLineEdit:focus {
+    border-color: #0d6efd;
+    outline: none;
+}
+
+QLineEdit:disabled {
+    background-color: #e9ecef;
+    color: #6c757d;
+}
+
+/* ComboBox controlado */
+QComboBox {
+    border: 2px solid #dee2e6;
+    border-radius: 4px;
+    padding: 8px 12px;
+    background-color: #ffffff;
+    font-size: 13px;
+    min-height: 35px;
+    max-height: 35px;
+}
+
+QComboBox:focus {
+    border-color: #0d6efd;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 25px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid #6c757d;
+    margin-right: 3px;
+}
+
+/* Labels */
+QLabel {
+    color: #495057;
+    font-weight: 500;
+}
+
+/* Título principal */
+QLabel[class="title"] {
+    font-size: 24px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 20px;
+}
+
+/* Subtítulo */
+QLabel[class="subtitle"] {
+    font-size: 18px;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 15px;
+}
+
+/* Label de erro */
+QLabel[class="error"] {
+    color: #dc3545;
+    font-weight: 500;
+    background-color: #f8d7da;
+    border: 1px solid #f1aeb5;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin: 5px 0;
+}
+
+/* Label de sucesso */
+QLabel[class="success"] {
+    color: #0f5132;
+    font-weight: 500;
+    background-color: #d1e7dd;
+    border: 1px solid #a3cfbb;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin: 5px 0;
+}
+
+/* ComboBox foi movido para baixo - removendo duplicata */
+
+/* Tabelas */
+QTableWidget {
+    gridline-color: #dee2e6;
+    background-color: #ffffff;
+    alternate-background-color: #f8f9fa;
+}
+
+QTableWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+QTableWidget::item:selected {
+    background-color: #0d6efd;
+    color: white;
+}
+
+QHeaderView::section {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 10px;
+    border: 1px solid #dee2e6;
+    font-weight: 600;
+}
+
+/* Menu lateral da dashboard */
+QWidget[class="sidebar"] {
+    background-color: #343a40;
+    color: white;
+    border-right: 1px solid #495057;
+}
+
+QWidget[class="sidebar"] QLabel {
+    color: white;
+    font-weight: 600;
+}
+
+QWidget[class="sidebar"] QPushButton {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #495057;
+    text-align: left;
+    padding: 12px 16px;
+    margin: 2px 0;
+}
+
+QWidget[class="sidebar"] QPushButton:hover {
+    background-color: #495057;
+    border-color: #6c757d;
+}
+
+QWidget[class="sidebar"] QPushButton:pressed {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+/* Área de scroll */
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QScrollArea > QWidget > QWidget {
+    background-color: #ffffff;
+}
+
+/* Barras de rolagem */
+QScrollBar:vertical {
+    background-color: #f8f9fa;
+    width: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #dee2e6;
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #ced4da;
+}
+
+/* Labels de formulário */
+QLabel {
+    font-weight: 500;
+    color: #495057;
+    margin-bottom: 5px;
+}
+
+/* Espaçamento melhor para formulários */
+QVBoxLayout {
+    spacing: 15px;
+}
